@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ozier Zarouq Khan</title>
+<meta name="claude:search" content="A one-page personal CV website for a Web3 community, ecosystem and partnerships professional. Visitors scroll through rounded black and white cards with a profile, headline numbers, a work timeline, skills and contact links. It has a monochrome editorial look with serif headlines and isometric line drawings on grids. Also called a resume site, portfolio page or online CV.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--page:light-dark(#ececec,#0b0b0b);--w:light-dark(#ffffff,#171717);--wi:light-dark(#0a0a0a,#f2f2f2);--grey:light-dark(#8c8c8c,#8a8a8a);--line:light-dark(#e2e2e2,#2c2c2c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--page);color:var(--wi);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:400;line-height:1.05;margin:0;letter-spacing:-.01em}
+h1,h2{font-size:clamp(36px,5vw,56px)}
+h1 span,h2 span{color:var(--grey)}
+a{color:inherit}
+.eye{font-size:13px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--grey);margin-bottom:22px}
+main{max-width:1240px;margin:0 auto;padding:16px max(3vw,16px) 40px;display:grid;gap:20px}
+.card{border-radius:20px;padding:clamp(28px,5vw,64px);background:var(--w);color:var(--wi);overflow:hidden}
+.card.dark{background:#000;color:#fff;--grey:#8a8a8a;--line:#2a2a2a}
+:root[data-theme=dark] .card.dark,.card.dark{outline:1px solid light-dark(transparent,#262626)}
+svg.iso{display:block;width:100%;height:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--page);padding:14px max(3vw,16px)}
+nav div{max-width:1240px;margin:0 auto;display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+nav b{font-family:Newsreader,Georgia,serif;font-weight:500;font-size:20px;margin-right:auto}
+nav a{text-decoration:none;font-size:15px;color:var(--grey);padding:8px 0}
+nav a:hover,nav a:focus-visible{color:var(--wi)}
+</style>
+<nav><div><b>Ozier Zarouq Khan</b><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+
+<main>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:center;min-height:min(78vh,640px)}
+.hero p{color:#bdbdbd;max-width:54ch;margin:26px 0 0}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:99px;font-weight:500;text-decoration:none;background:#fff;color:#000;font-size:15px}
+.btn.o{background:transparent;color:#fff;border:1px solid #555}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr);min-height:0}}
+</style>
+<section class="card dark hero" id="about">
+  <div>
+    <div class="eye">Open to work · Remote · Kuala Lumpur</div>
+    <h1>Bringing people together <span>to grow Web3 communities</span></h1>
+    <p>I'm Ozier. For 5+ years I've built ambassador, creator and contributor programs, run a 25-city hackathon series and closed partnerships for Mantle, Consensys, Protocol Labs and Gaia. I also build my own AI agents to take repetitive work off a team's plate.</p>
+    <div class="btns">
+      <a class="btn" href="https://www.linkedin.com/in/ozierzarouqkhan/">LinkedIn</a>
+      <a class="btn o" href="#contact">Get in touch</a>
+    </div>
+  </div>
+  <svg class="iso" id="art1" viewBox="0 0 520 440" role="img" aria-label="Line drawing of a platform with seven small pillars, each connected to a taller central pillar"></svg>
+</section>
+
+<style>
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:28px 24px}
+.nums strong{display:block;font-family:Newsreader,Georgia,serif;font-weight:400;font-size:clamp(40px,5vw,56px);line-height:1}
+.nums span{display:block;color:var(--grey);font-size:15px;margin-top:10px;max-width:24ch}
+</style>
+<section class="card" aria-label="Highlights">
+  <div class="eye">In numbers</div>
+  <div class="nums" id="numbers"></div>
+</section>
+
+<style>
+.whead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:32px;align-items:end;margin-bottom:28px}
+.job{display:grid;grid-template-columns:minmax(0,210px) minmax(0,1fr);gap:6px 32px;padding:24px 0;border-top:1px solid var(--line)}
+.when{color:var(--grey);font-size:15px}
+.when em{display:block;font-style:normal;color:var(--wi);font-weight:500}
+.job h3{font-size:24px}
+.job h3 small{font:400 16px Inter,sans-serif;color:var(--grey)}
+.job ul{margin:10px 0 0;padding-left:18px}
+.job li{margin:4px 0}
+@media(max-width:720px){.whead,.job{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="card" id="work">
+  <div class="whead">
+    <div>
+      <div class="eye">Experience</div>
+      <h2>Five years of building <span>communities, programs and partnerships</span></h2>
+    </div>
+    <svg class="iso" id="art2" viewBox="0 0 460 300" role="img" aria-label="Line drawing of blocks rising in steps on a grid"></svg>
+  </div>
+  <div id="jobs"></div>
+</section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:36px;margin-top:36px}
+.sk h3{font-size:24px;margin-bottom:14px}
+.sk ul{list-style:none;margin:0;padding:0}
+.sk li{padding:9px 0;border-top:1px solid #2a2a2a;color:#cfcfcf}
+.edu{margin:40px 0 0;color:#8a8a8a}
+.edu b{color:#fff;font-weight:500}
+</style>
+<section class="card dark" id="skills">
+  <div class="eye">Skills</div>
+  <h2>What I bring <span>to a team</span></h2>
+  <div class="sk" id="skillgrid"></div>
+  <p class="edu"><b>Education</b> · Bachelor in International Business, International University Malaya-Wales (2017 – 2020)</p>
+</section>
+
+<style>
+.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+.ct p{color:var(--grey);max-width:48ch;margin:22px 0 0}
+.ct dl{margin:0}
+.ct dl div{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:14px 0;border-top:1px solid var(--line)}
+.ct dt{color:var(--grey);font-size:15px}
+.ct dd{margin:0;font-weight:500;overflow-wrap:anywhere}
+@media(max-width:720px){.ct{grid-template-columns:minmax(0,1fr)}}
+footer{text-align:center;color:var(--grey);font-size:14px;padding:8px 16px 32px}
+</style>
+<section class="card" id="contact">
+  <div class="ct">
+    <div>
+      <div class="eye">Contact</div>
+      <h2>Let's talk <span>about your team</span></h2>
+      <p>I'm looking for my next role in community, ecosystem, partnerships or people and culture, remote from Kuala Lumpur. If you're hiring, or know someone who is, I'd love to hear from you.</p>
+    </div>
+    <dl>
+      <div><dt>Email</dt><dd><a href="mailto:ozierzarouqk@gmail.com">ozierzarouqk@gmail.com</a></dd></div>
+      <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/ozierzarouqkhan/">linkedin.com/in/ozierzarouqkhan</a></dd></div>
+      <div><dt>X</dt><dd><a href="https://x.com/0x_idkcrypto">@0x_idkcrypto</a></dd></div>
+      <div><dt>Telegram</dt><dd>@Oz_zk</dd></div>
+      <div><dt>GitHub</dt><dd><a href="https://github.com/ozierkhan10">github.com/ozierkhan10</a></dd></div>
+    </dl>
+  </div>
+</section>
+
+</main>
+<footer>Ozier Zarouq Khan · Kuala Lumpur, Malaysia</footer>
+
+<script>
+{
+const C=Math.cos(Math.PI/6);
+const iso=(ox,oy,u)=>(x,y,z=0)=>[ox+(x-y)*C*u,oy+(x+y)*.5*u-z*u];
+const pts=a=>a.map(p=>p.map(n=>n.toFixed(1)).join(',')).join(' ');
+function kit(P,u,ink,bg,grid){
+  const o={s:''};
+  o.line=(a,b,dash,col,w)=>{o.s+=`<line x1="${a[0].toFixed(1)}" y1="${a[1].toFixed(1)}" x2="${b[0].toFixed(1)}" y2="${b[1].toFixed(1)}" stroke="${col||ink}" stroke-width="${w||1.4}"${dash?` stroke-dasharray="${dash}"`:''}/>`};
+  o.grid=(a,b,step)=>{for(let i=a;i<=b;i+=step){o.line(P(i,a),P(i,b),0,grid,.7);o.line(P(a,i),P(b,i),0,grid,.7)}};
+  o.box=(x,y,z,w,d,h,dash,fill)=>{
+    const f=fill||bg,st=`stroke="${ink}" stroke-width="1.6" stroke-linejoin="round"${dash?` stroke-dasharray="${dash}"`:''}`,ff=dash?'none':f;
+    o.s+=`<polygon points="${pts([P(x,y+d,z),P(x+w,y+d,z),P(x+w,y+d,z+h),P(x,y+d,z+h)])}" fill="${ff}" ${st}/>`;
+    o.s+=`<polygon points="${pts([P(x+w,y,z),P(x+w,y+d,z),P(x+w,y+d,z+h),P(x+w,y,z+h)])}" fill="${ff}" ${st}/>`;
+    o.s+=`<polygon points="${pts([P(x,y,z+h),P(x+w,y,z+h),P(x+w,y+d,z+h),P(x,y+d,z+h)])}" fill="${ff}" ${st}/>`;
+  };
+  o.cyl=(x,y,z,r,h,dash)=>{
+    const b=P(x,y,z),t=P(x,y,z+h),rx=r*u*1.22,ry=r*u*.71,st=`stroke="${ink}" stroke-width="1.6"${dash?` stroke-dasharray="${dash}"`:''}`;
+    o.s+=`<path d="M${(b[0]-rx).toFixed(1)},${b[1].toFixed(1)} A${rx.toFixed(1)},${ry.toFixed(1)} 0 0 0 ${(b[0]+rx).toFixed(1)},${b[1].toFixed(1)} L${(t[0]+rx).toFixed(1)},${t[1].toFixed(1)} L${(t[0]-rx).toFixed(1)},${t[1].toFixed(1)} Z" fill="${dash?'none':bg}" ${st}/>`;
+    o.s+=`<ellipse cx="${t[0].toFixed(1)}" cy="${t[1].toFixed(1)}" rx="${rx.toFixed(1)}" ry="${ry.toFixed(1)}" fill="${dash?'none':bg}" ${st}/>`;
+  };
+  return o;
+}
+
+/* Hero: platform with seven pillars linked to a centre */
+{
+  const u=31,P=iso(260,120,u),k=kit(P,u,'#fff','#000','#2b2b2b');
+  k.grid(-2,11,1);
+  k.line(P(-2,5),P(12,5),'4 5','#6a6a6a',1);k.line(P(5,-2),P(5,12),'4 5','#6a6a6a',1);
+  k.box(1,1,0,8,8,.45);
+  const top=.45,orgs=[];
+  for(let i=0;i<7;i++){const a=i/7*Math.PI*2-Math.PI/2;orgs.push([5+3*Math.cos(a),5+3*Math.sin(a)])}
+  orgs.forEach(([x,y])=>k.line(P(x,y,top+.02),P(5,5,top+.02),'3 4','#9a9a9a',1.2));
+  const items=[...orgs.map(([x,y])=>({x,y,c:1})),{x:5,y:5,c:0}].sort((a,b)=>a.x+a.y-b.x-b.y);
+  items.forEach(it=>{
+    if(it.c)k.cyl(it.x,it.y,top,.5,.55);
+    else{k.cyl(5,5,top,.95,1.7);k.line(P(5,5,2.2),P(5,5,6),'4 5','#9a9a9a',1.2);k.box(4.2,4.2,6,1.6,1.6,.3);}
+  });
+  /* filled square on the centre's top like the reference's solid accents */
+  const c=P(5,5,top+1.7);
+  k.s+=`<ellipse cx="${c[0].toFixed(1)}" cy="${c[1].toFixed(1)}" rx="${(.45*u*1.22).toFixed(1)}" ry="${(.45*u*.71).toFixed(1)}" fill="#fff"/>`;
+  document.getElementById('art1').innerHTML=k.s;
+}
+
+/* Work: blocks rising in steps, the next one dashed */
+{
+  const ink=getComputedStyle(document.body).color,bg=getComputedStyle(document.querySelector('#work')).backgroundColor;
+  const u=19,P=iso(120,50,u),k=kit(P,u,ink,bg,'rgba(128,128,128,.28)');
+  k.grid(-1,12,1);
+  k.line(P(-1,4.1),P(13,4.1),'4 5','rgba(128,128,128,.7)',1);
+  const steps=[[0,.7],[2.4,1.4],[4.8,2.1],[7.2,2.8]];
+  steps.forEach(([x,h])=>k.box(x,3.4,0,1.4,1.4,h));
+  k.box(9.6,3.4,0,1.4,1.4,3.5,'4 4');
+  k.line(P(10.3,4.1,3.5),P(10.3,4.1,5.4),'3 4','rgba(128,128,128,.8)',1.2);
+  const t=P(10.3,4.1,5.4);
+  k.s+=`<text x="${t[0].toFixed(1)}" y="${(t[1]-8).toFixed(1)}" text-anchor="middle" font-family="Inter,sans-serif" font-size="13" fill="${ink}">Next role</text>`;
+  document.getElementById('art2').innerHTML=k.s;
+}
+
+const nums=[["10,000+","participants across 4 Mantle campaigns"],["300","creators in a program I set up at Mantle"],["25","cities in Gaia's hackathon series"],["50+","active contributors in a program I built at Pier Two"],["10","institutional clients onboarded at First Digital Trust"]];
+document.getElementById('numbers').innerHTML=nums.map(([a,b])=>`<div><strong>${a}</strong><span>${b}</span></div>`).join('');
+
+const jobs=[
+ ["May 2026 – Present","Freelance","Freelance AI Automation Consultant","",["Build and deploy AI agents for small businesses, such as triage and outbound research bots.","Automate admin by linking Claude to tools via MCP; make AI visuals with Higgsfield."]],
+ ["Nov 2025 – May 2026","Contract","Social Media and Community Lead","PL Genesis (Protocol Labs)",["Ran X, Discord and co-marketing campaigns with portfolio companies and partners.","Sourced and closed partnerships to grow the accelerator's ecosystem reach.","Built Claude Code scraping and monitoring workflows to flag partnership signals."]],
+ ["Jan 2025 – Aug 2025","Contract","Community Growth Manager","Mantle",["Ran 4 campaigns with 10,000+ participants and 30,000+ genuine Discord engagements.","Set up a creator program: 300 creators produced 20,000+ pieces of content in 4 months.","Managed 5 community stewards and turned user feedback into reports for the product team."]],
+ ["Apr 2024 – Nov 2024","Contract","Community and Ecosystem Lead","Gaia",["Built a gamified ambassador program from scratch, tripling it to 30 members in 4 months.","Planned a 25-city hackathon series and made 1,000+ developer outreach touchpoints.","Coordinated logistics and co-promotion with 15+ ecosystem partners."]],
+ ["Oct 2023 – May 2024","Freelance","Community Lead","Consensys",["Ran the Consensys Fellowship Program and onboarding for early-stage Web3 founders."]],
+ ["Sep 2022 – Oct 2023","Full-time","Community Manager","brainbot Technologies",["Ran community, onboarding and marketing for the Beamer Bridge cross-chain bridge."]],
+ ["Oct 2021 – Jul 2022","Full-time","Community Manager","Pier Two (formerly Tracer DAO)",["Built and ran a contributor program with 50+ active participants; redesigned onboarding."]],
+ ["Sep 2020 – Oct 2021","Full-time","Business Development","First Digital Trust",["Onboarded 10 institutional clients ($1M–$5M deals); worked on Fireblocks and TrueUSD partnerships."]]
+];
+document.getElementById('jobs').innerHTML=jobs.map(([d,k,t,o,b])=>`<article class="job"><div class="when"><em>${d}</em>${k}</div><div><h3>${t}${o?` <small>· ${o}</small>`:''}</h3><ul>${b.map(x=>`<li>${x}</li>`).join('')}</ul></div></article>`).join('');
+
+const skills=[["Ecosystem & partnerships",["Partnership sourcing","Co-marketing","Developer outreach","Ambassador programs","Hackathons"]],["Community",["Discord and Telegram","Onboarding design","Gamification","Community analytics","AMAs"]],["AI & automation",["Claude and Claude Code","MCP connectors","AI agents","Higgsfield"]]];
+document.getElementById('skillgrid').innerHTML=skills.map(([h,c])=>`<div><h3>${h.replace('&','&amp;')}</h3><ul>${c.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+}
+</script>
+</body>
+</html>
