@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ozier Zarouq Khan</title>
-<meta name="claude:search" content="A one-page personal CV website for a Web3 community, ecosystem and partnerships professional. Visitors scroll through rounded black and white cards with a profile, headline numbers, a work timeline, skills and contact links. It has a monochrome editorial look with serif headlines and isometric line drawings on grids. Also called a resume site, portfolio page or online CV.">
+<meta name="claude:search" content="A one-page personal CV website for a Web3 community, ecosystem and partnerships professional. Visitors scroll through rounded black and white cards with a profile, headline numbers, a work timeline, skills, the kind of role wanted and contact links. It has a monochrome editorial look with serif headlines and isometric line drawings on grids. Also called a resume site, portfolio page or online CV.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -35,13 +35,16 @@ nav b{font-family:Newsreader,Georgia,serif;font-weight:500;font-size:20px;margin
 nav a{text-decoration:none;font-size:15px;color:var(--grey);padding:8px 0}
 nav a:hover,nav a:focus-visible{color:var(--wi)}
 </style>
-<nav><div><b>Ozier Zarouq Khan</b><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+<nav><div><b>Ozier Zarouq Khan</b><a href="#work">Work</a><a href="#skills">Skills</a><a href="#looking">Looking for</a><a href="#contact">Contact</a></div></nav>
 
 <main>
 
 <style>
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:center;min-height:min(78vh,640px)}
 .hero p{color:#bdbdbd;max-width:54ch;margin:26px 0 0}
+.proud{list-style:none;margin:16px 0 0;padding:0;max-width:56ch}
+.proud li{color:#e6e6e6;padding:10px 0 10px 26px;border-top:1px solid #262626;position:relative}
+.proud li::before{content:'→';position:absolute;left:0;color:#8a8a8a}
 .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
 .btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:99px;font-weight:500;text-decoration:none;background:#fff;color:#000;font-size:15px}
 .btn.o{background:transparent;color:#fff;border:1px solid #555}
@@ -50,9 +53,15 @@ nav a:hover,nav a:focus-visible{color:var(--wi)}
 </style>
 <section class="card dark hero" id="about">
   <div>
-    <div class="eye">Open to work · Remote · Kuala Lumpur</div>
-    <h1>Bringing people together <span>to grow Web3 communities</span></h1>
-    <p>I'm Ozier. For 5+ years I've built ambassador, creator and contributor programs, run a 25-city hackathon series and closed partnerships for Mantle, Consensys, Protocol Labs and Gaia. I also build my own AI agents to take repetitive work off a team's plate.</p>
+    <div class="eye">Open to work · Kuala Lumpur</div>
+    <h1>Building relationships <span>that help teams and communities grow</span></h1>
+    <p>I'm Ozier. For 5+ years I've been the person who brings people together, from contributors and creators to founders and partners. Some things I'm proud of:</p>
+    <ul class="proud">
+      <li>Built ambassador programs from zero and planned hackathon series across multiple cities.</li>
+      <li>Ran campaigns with 10,000+ participants, plus a creator program of 300 creators.</li>
+      <li>Ran an accelerator program for early-stage founders.</li>
+      <li>Onboarded 10 institutional clients in my previous BD role.</li>
+    </ul>
     <div class="btns">
       <a class="btn" href="https://www.linkedin.com/in/ozierzarouqkhan/">LinkedIn</a>
       <a class="btn o" href="#contact">Get in touch</a>
@@ -109,6 +118,28 @@ nav a:hover,nav a:focus-visible{color:var(--wi)}
 </section>
 
 <style>
+.look{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px;align-items:start}
+.look ul{list-style:none;margin:0;padding:0}
+.look li{display:flex;gap:16px;padding:18px 0;border-top:1px solid var(--line);font-family:Newsreader,Georgia,serif;font-size:clamp(20px,2.4vw,26px);line-height:1.25}
+.look li:last-child{border-bottom:1px solid var(--line)}
+.look li b{flex:none;width:22px;font-weight:400;color:var(--grey)}
+@media(max-width:720px){.look{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="card" id="looking">
+  <div class="look">
+    <div>
+      <div class="eye">What I'm looking for</div>
+      <h2>My next role <span>and the team behind it</span></h2>
+    </div>
+    <ul>
+      <li><b>→</b>Community, ecosystem, partnerships or people and culture roles</li>
+      <li><b>→</b>Remote, hybrid or onsite, based in Kuala Lumpur</li>
+      <li><b>→</b>A team that cares about its people and is building something real</li>
+    </ul>
+  </div>
+</section>
+
+<style>
 .ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
 .ct p{color:var(--grey);max-width:48ch;margin:22px 0 0}
 .ct dl{margin:0}
@@ -118,12 +149,12 @@ nav a:hover,nav a:focus-visible{color:var(--wi)}
 @media(max-width:720px){.ct{grid-template-columns:minmax(0,1fr)}}
 footer{text-align:center;color:var(--grey);font-size:14px;padding:8px 16px 32px}
 </style>
-<section class="card" id="contact">
+<section class="card dark" id="contact">
   <div class="ct">
     <div>
       <div class="eye">Contact</div>
       <h2>Let's talk <span>about your team</span></h2>
-      <p>I'm looking for my next role in community, ecosystem, partnerships or people and culture, remote from Kuala Lumpur. If you're hiring, or know someone who is, I'd love to hear from you.</p>
+      <p>If your team is hiring, or you know someone who is, I'd love to hear from you.</p>
     </div>
     <dl>
       <div><dt>Email</dt><dd><a href="mailto:ozierzarouqk@gmail.com">ozierzarouqk@gmail.com</a></dd></div>
